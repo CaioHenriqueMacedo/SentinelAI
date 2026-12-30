@@ -5,6 +5,11 @@
 **AI Firewall · Guardrails Engine · Red-Team Runner · LLM Audit Console**
 
 *Inspect every prompt before it reaches the model, and every answer before it reaches the user.*
+## Preview da Interface
+
+<p align="center">
+  <img src="./preview.png" alt="SentinelAI — Dashboard e Firewall de IA" width="100%" />
+</p>
 
 <p>
   <a href="https://caiohenriquemacedo.github.io/SentinelAI/" target="_blank">
