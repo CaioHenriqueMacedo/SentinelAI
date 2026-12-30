@@ -8,7 +8,7 @@
 ## Preview da Interface
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/98b12d4c-7f42-41c0-a00c-cfdbc45e6dba" height="900" alt="SentinelAI"/>
+  <img src="https://github.com/user-attachments/assets/98b12d4c-7f42-41c0-a00c-cfdbc45e6dba" width="80%" height="800" alt="SentinelAI"/>
 </p>
 
 <p>
@@ -103,4 +103,4 @@ Este projeto é uma implementação de referência *client-side* para fins de de
 
 ## Autor e Licença
 
-Desenvolvido por **[Caio Henrique Macedo](https://github.com/CaioHenriqueMacedo)** · Distribuído sob a licença **MIT**.
+Desenvolvido por **[Caio Henrique da Silva Macedo](https://github.com/CaioHenriqueMacedo)** · Distribuído sob a licença **MIT**.
