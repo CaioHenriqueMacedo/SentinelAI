@@ -8,8 +8,7 @@
 ## Preview da Interface
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/98b12d4c-7f42-41c0-a00c-cfdbc45e6dba" height="900" alt="image"/>
-" alt="SentinelAI — Dashboard e Firewall de IA" width="100%" />
+  <img src="https://github.com/user-attachments/assets/98b12d4c-7f42-41c0-a00c-cfdbc45e6dba" height="900" alt="SentinelAI"/>
 </p>
 
 <p>
