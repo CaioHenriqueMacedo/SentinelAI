@@ -1,12 +1,5 @@
 <div align="center">
-
-# SentinelAI
-
-**AI Firewall · Guardrails Engine · Red-Team Runner · LLM Audit Console**
-
-*Inspect every prompt before it reaches the model, and every answer before it reaches the user.*
-<div align="center">
-
+  
 # SentinelAI
 
 **AI Firewall · Guardrails Engine · Red-Team Runner · LLM Audit Console**
