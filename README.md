@@ -48,8 +48,3 @@ flowchart LR
         I[1. Injection Check] --> P[2. PII & Secrets] --> D[3. Policy & FinOps]
     end
 
-    D -->|ALLOWED / REDACTED| L[LLM Gateway<br/>Sandbox ou Live API]
-    L --> H[4. Grounding Check]
-    H --> A[Audit Ledger SHA-256]
-    D -->|BLOCKED| A
-    A --> B[Dashboard & Drawer Forense]
