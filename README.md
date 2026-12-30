@@ -5,9 +5,16 @@
 **AI Firewall · Guardrails Engine · Red-Team Runner · LLM Audit Console**
 
 *Inspect every prompt before it reaches the model, and every answer before it reaches the user.*
+<div align="center">
+
+# SentinelAI
+
+**AI Firewall · Guardrails Engine · Red-Team Runner · LLM Audit Console**
+
+*Inspect every prompt before it reaches the model, and every answer before it reaches the user.*
 
 <p>
-  <a href="[https://caiohenriquemacedo.github.io/SentinelAI/](https://caiohenriquemacedo.github.io/SentinelAI/)" target="_blank">
+  <a href="https://caiohenriquemacedo.github.io/SentinelAI/" target="_blank">
     <strong>Abrir Live Demo →</strong>
   </a>
 </p>
